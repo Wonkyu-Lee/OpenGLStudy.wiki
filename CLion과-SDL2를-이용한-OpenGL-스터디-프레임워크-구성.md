@@ -104,7 +104,7 @@ private:
 };
 ```
 
-## 키 값에 따라 배경색을 바꾸는 BlankApp을 만들어 보자.
+## 키 입력에 따라 배경색을 바꾸는 BlankApp을 만들어 보자.
 Application을 상속 받아서 필요한 메소드들만 override했다.
 ```cpp
 void BlankApp::onAcquireContext() {
